@@ -1,6 +1,4 @@
-/* ====================================
-   RESET & BASE STYLES
-==================================== */
+/* RESET & BASE STYLES */
 * {
   margin: 0;
   padding: 0;
@@ -38,9 +36,7 @@ body {
   padding: 0 20px;
 }
 
-/* ====================================
-   NAVIGATION
-==================================== */
+/*NAVIGATION */
 .navbar {
   position: fixed;
   top: 0;
@@ -120,9 +116,7 @@ body {
   transition: var(--transition);
 }
 
-/* ====================================
-   HERO SECTION WITH CANVAS
-==================================== */
+/*HERO SECTION */
 .hero-section {
   position: relative;
   height: 300vh;
@@ -167,7 +161,7 @@ body {
 
 .hero-title {
   font-size: clamp(1rem, 2.5vw, 1.5rem);
-  color: var(--text-secondary);
+  color: var(--text-primary);
   margin-bottom: 1.5rem;
   font-weight: 400;
   animation: fadeInUp 0.8s ease-out 0.2s backwards;
@@ -175,7 +169,7 @@ body {
 
 .hero-tagline {
   font-size: clamp(1rem, 2vw, 1.2rem);
-  color: var(--text-secondary);
+  color: var(--text-primary);
   margin-bottom: 2.5rem;
   max-width: 700px;
   margin-left: auto;
@@ -253,9 +247,7 @@ body {
   margin: 0 auto;
 }
 
-/* ====================================
-   SECTIONS
-==================================== */
+/*SECTIONS */
 .section {
   padding: 100px 0;
   background: var(--bg-section);
@@ -288,9 +280,7 @@ body {
   background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
 }
 
-/* ====================================
-   ABOUT SECTION
-==================================== */
+/* ABOUT SECTION*/
 .about-content {
   max-width: 900px;
   margin: 0 auto;
@@ -308,9 +298,7 @@ body {
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
-/* ====================================
-   SKILLS SECTION
-==================================== */
+/* SKILLS SECTION*/
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -362,9 +350,7 @@ body {
   color: var(--primary-color);
 }
 
-/* ====================================
-   EXPERIENCE SECTION
-==================================== */
+/*EXPERIENCE SECTION*/
 .timeline {
   position: relative;
   max-width: 900px;
@@ -464,9 +450,7 @@ body {
   color: var(--primary-color);
 }
 
-/* ====================================
-   PROJECTS SECTION
-==================================== */
+/* PROJECTS SECTION*/
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -521,9 +505,7 @@ body {
   border: 1px solid rgba(0, 212, 255, 0.3);
 }
 
-/* ====================================
-   CERTIFICATIONS SECTION
-==================================== */
+/* CERTIFICATIONS SECTION */
 .certifications-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -561,9 +543,7 @@ body {
   font-size: 0.95rem;
 }
 
-/* ====================================
-   INTERESTS SECTION
-==================================== */
+/* INTERESTS SECTION */
 .interests-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -597,9 +577,7 @@ body {
   color: var(--text-primary);
 }
 
-/* ====================================
-   EDUCATION SECTION
-==================================== */
+/*EDUCATION SECTION*/
 .education-content {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -647,9 +625,7 @@ body {
   font-size: 1.1rem;
 }
 
-/* ====================================
-   CONTACT SECTION
-==================================== */
+/* CONTACT SECTION */
 .contact-content {
   max-width: 800px;
   margin: 0 auto;
@@ -704,9 +680,7 @@ body {
   color: var(--primary-color);
 }
 
-/* ====================================
-   FOOTER
-==================================== */
+/* FOOTER*/
 .footer {
   background: var(--bg-dark);
   padding: 3rem 0;
@@ -719,9 +693,7 @@ body {
   margin: 0.5rem 0;
 }
 
-/* ====================================
-   CHATBOT STYLES
-==================================== */
+/* CHATBOT STYLES */
 #chat-wrapper {
     position: fixed;
     bottom: 30px;
@@ -854,9 +826,7 @@ body {
     }
 }
 
-/* ====================================
-   ANIMATIONS
-==================================== */
+/* ANIMATIONS*/
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -880,9 +850,7 @@ body {
   }
 }
 
-/* ====================================
-   RESPONSIVE DESIGN
-==================================== */
+/* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
   .nav-menu {
     position: fixed;
